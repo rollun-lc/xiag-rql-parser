@@ -75,7 +75,7 @@ class Lexer
      */
     protected function isMatch($regex)
     {
-        return preg_match($regex, $this->code, $match, null, $this->cursor) ? $match[0] : false;
+        return preg_match($regex, $this->code, $match, 0, $this->cursor) ? $match[0] : false;
     }
 
     protected function lexExpression()
