@@ -1,3 +1,9 @@
+**Fork of [`xiag/rql-parser`](https://packagist.org/packages/xiag/rql-parser)**  
+Based on tag `v1.0.2` of https://github.com/libgraviton/rql-parser.
+
+Original code is licensed under **GPL-2.0**.  
+This fork keeps the same license (see `LICENSE` file).
+
 RQL parser
 ==========
 

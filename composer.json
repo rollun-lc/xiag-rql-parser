@@ -1,7 +1,18 @@
 {
   "name": "rollun-com/xiag-rql-parser",
+  "description": "Fork of xiag/rql-parser with additional fixes.",
   "keywords": ["rest", "rql", "resource", "query", "language", "parser"],
   "license": "GPL-2.0",
+  "authors": [
+    {
+      "name": "XIAG AG",
+      "role": "Original authors"
+    },
+    {
+      "name": "vadymk-rollun",
+      "role": "Maintainer of this fork"
+    }
+  ],
   "autoload": {
     "psr-4": { "Xiag\\Rql\\Parser\\": "src/"}
   },
